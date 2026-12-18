@@ -8,7 +8,7 @@ A live ASCII wallpaper for macOS. A humpback swims through shafts of light and s
 
 ## Get started
 
-Pelagic requires macOS 13 or later. The downloadable app is ad hoc signed and has no Apple notarization. macOS may block it on first launch. You can also [build it locally](#build-from-source).
+The latest download runs on Apple silicon Macs with macOS 13 or later. Pelagic 1.1.1 is signed with Developer ID and notarized by Apple. The app includes its notarization ticket, so macOS can verify it offline. You may still see the [standard first-launch confirmation](https://support.apple.com/en-us/102445) for apps downloaded from the internet.
 
 1. Unzip the download, move **Pelagic.app** to Applications and open it. Sound starts on first launch.
 2. Click the **whale tail** in the menu bar to open the controls. If the icon is hidden, open Pelagic again from Finder.
@@ -40,7 +40,7 @@ cd pelagic
 open build/Pelagic.app
 ```
 
-The script builds for the current Mac architecture, signs the app locally and creates `build/Pelagic-macOS.zip`. For another build, choose a fresh destination such as `./build.sh build/next`.
+The script builds for the current Mac architecture and creates `build/Pelagic-macOS.zip` with an ad hoc signature for local development. The published download goes through a separate [Developer ID signing and notarization process](docs/releasing.md). For another build, choose a fresh destination such as `./build.sh build/next`.
 
 ### Edit the animation
 
