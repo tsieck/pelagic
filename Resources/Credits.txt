@@ -1,0 +1,8 @@
+Pelagic • Underwater sound
+Humpback whale song recorded in November 2020 by the National Park Service at Glacier Bay National Park and Preserve, Alaska.
+Recording credit NPS / Chris Gabriele. No claim to original U.S. Government works.
+https://www.nps.gov/glba/blogs/humpback-whale-song-november-2020.htm
+https://www.nps.gov/glba/learn/nature/soundclips.htm
+The 16 excerpts have been trimmed, filtered and faded for background listening.
+Ocean ambience and bubble textures were generated procedurally for Pelagic.
+Three.js license included in THREE-LICENSE.txt.
